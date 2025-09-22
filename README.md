@@ -112,7 +112,8 @@ Driver JDBC: A classe Conexão.java utiliza o driver JDBC do MySQL para conectar
 
 Tela de Login
 
-Captura de tela 2025-09-19 165934
+<img width="405" height="336" alt="image" src="https://github.com/user-attachments/assets/ad780002-e632-4262-bcbe-6614943f86c4" />
+
 Possíveis Melhorias
 
 Criptografia de Senha: Usar BCrypt ou outro algoritmo de criptografia para armazenar senhas de forma segura.
